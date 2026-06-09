@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Actividad de Dinamización</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar" aria-label="Navegacion principal">
+      <button class="icon-button" id="homeBtn" type="button" aria-label="Ir a portada" title="Inicio">
+        <span class="icon-home"></span>
+      </button>
+      <div class="logo-slot" aria-label="Logo Cibercolegio UCN">
+        <img src="logo-ciber-ucn.png" alt="Logo Cibercolegio UCN">
+      </div>
+      <div class="route-meta">
+        <span class="eyebrow">Ética y Valores</span>
+        <strong>Actividad de Dinamización</strong>
+        <em>CLEI 4</em>
+      </div>
+      <button class="reset-button" id="resetBtn" type="button">Reiniciar ruta</button>
+      <div class="progress-area" aria-label="Progreso de la ruta">
+        <span id="progressLabel">0%</span>
+        <div class="progress-track">
+          <div id="progressFill" class="progress-fill"></div>
+        </div>
+      </div>
+    </header>
+
+    <main id="screenHost" class="screen-host" tabindex="-1"></main>
+
+    <footer class="navdock" aria-label="Controles de navegacion">
+      <button id="prevBtn" class="nav-button" type="button">Anterior</button>
+      <button id="mapBtn" class="nav-button" type="button">Volver al mapa</button>
+      <button id="nextBtn" class="nav-button primary" type="button">Siguiente</button>
+    </footer>
+  </div>
+
+  <div class="modal-backdrop" id="modalBackdrop" hidden>
+    <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" type="button" aria-label="Cerrar ventana">×</button>
+      <h2 id="modalTitle"></h2>
+      <div id="modalContent" class="modal-content"></div>
+    </section>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
